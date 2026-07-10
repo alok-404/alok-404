@@ -12,7 +12,7 @@ I'm currently focused on creating impactful applications, contributing to open s
 ## 🛠️ Tools 
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=vscode,github" />
+  <img src="https://skillicons.dev/icons?i=vscode,github,git" />
 </p>
 
 ## 🤖 AI Models I Work With
