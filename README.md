@@ -3,13 +3,13 @@
 I'm an AI & Machine Learning student who enjoys turning ideas into practical software. I like building products, exploring data, and learning how technology solves real problems. Every project helps me improve my skills in development, machine learning.
 
 I'm currently focused on creating impactful applications, contributing to open source, and growing as a software engineer.
-## 💻 Languages I Use
+## 💻 Languages 
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=cpp,python" />
 </p>
 
-## 🛠️ Tools I Use
+## 🛠️ Tools 
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=vscode,github" />
