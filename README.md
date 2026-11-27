@@ -24,7 +24,7 @@ I'm currently focused on creating impactful applications, contributing to open s
 </p>
 <!--
 **alok-404/alok-404** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=alok-404)](https://git.io/streak-stats)
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
