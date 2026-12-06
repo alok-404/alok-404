@@ -15,7 +15,7 @@ I'm currently focused on creating impactful applications, contributing to open s
   <img src="https://skillicons.dev/icons?i=vscode,github,git" />
 </p>
 
-## 🤖 AI Models I Work With
+## 🤖 AI Models 
 
 <p align="left">
   <img src="https://img.shields.io/badge/Claude-CC785C?style=for-the-badge&logo=anthropic&logoColor=white" />
